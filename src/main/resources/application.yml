@@ -1,0 +1,18 @@
+
+server:
+  port: 8080
+
+cit:
+  api-key: 7d86f4333c232a15d4f90cfbaf0e0e8b1f9dea409b10f449abeef3948786c860
+  otp-api-key: 82fcf81f2f56994333c480da235c31657c768d8df46a8beef62b06ebb11a3ae2
+
+  sms:
+    base-url: https://dev.sms.custom-it.co.ls
+
+
+  whatsapp:
+    base-url: https://dev.whatsapp.custom-it.co.ls
+    session-id: 7cafa51476f7de83167d7f27d4f80aea
+
+  otp:
+    base-url: https://dev.authv1.custom-it.co.ls

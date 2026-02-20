@@ -1,0 +1,13 @@
+com\cit\controller\OtpController.class
+com\cit\dto\whatsapp\WhatsAppTextRequest.class
+com\cit\config\RestTemplateConfig.class
+com\cit\service\WhatsAppService.class
+com\cit\controller\SmsController.class
+com\cit\dto\otp\OtpGenerateRequest.class
+com\cit\service\OtpService.class
+com\cit\dto\sms\BulkSmsRequest.class
+com\cit\controller\WhatsAppController.class
+com\cit\dto\otp\OtpVerifyRequest.class
+com\cit\dto\sms\SendSmsRequest.class
+com\cit\service\SmsService.class
+com\cit\CitCommunicationServiceApplication.class
